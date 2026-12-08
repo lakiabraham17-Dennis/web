@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | FIRST KITCHEN RESTAURANT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index (1).html" class="brand">FIRST KITCHEN</a>
+      <ul class="nav-links">
+        <li><a href="index (1).html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="book.html">Book Table</a></li>
+      </ul>
+      <div class="nav-actions">
+        <select id="currencySelect" class="currency-select" aria-label="Select Currency">
+          <option value="NGN">🇳🇬 NGN (₦)</option>
+          <option value="USD">🇺🇸 USD ($)</option>
+        </select>
+        <button id="openCartBtn" class="cart-toggle-btn">
+          Cart <span id="cartBadge" class="cart-badge">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container">
+    <div class="section-header">
+      <span class="section-subtitle">Explore Our Kitchens</span>
+      <h2 class="section-title">International Menu</h2>
+    </div>
+
+    <div class="menu-controls">
+      <div class="search-box">
+        <input type="text" id="menuSearch" placeholder="Search dishes (e.g., Jollof, Steak, Kung Pao, Burger)...">
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All Cuisines</button>
+        <button class="filter-btn" data-filter="nigerian">🇳🇬 Nigerian</button>
+        <button class="filter-btn" data-filter="american">🇺🇸 American</button>
+        <button class="filter-btn" data-filter="chinese">🇨🇳 Chinese</button>
+        <button class="filter-btn" data-filter="french">🇫🇷 French</button>
+      </div>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-card" data-cuisine="nigerian">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇳🇬 Nigerian</span>
+          <img src="images/smoky.jpg" alt="Smoky Party Jollof & Peppered Chicken">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Smoky Party Jollof & Peppered Chicken</h4>
+            <p>Long-grain rice slow-cooked in roasted tomato-pepper sauce, served with spicy grilled chicken and sweet fried plantains.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="6500">₦6,500</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="nigerian">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇳🇬 Nigerian</span>
+          <img src="images/pounded yam.jpg" alt="Pounded Yam & Rich Egusi Soup">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Pounded Yam & Rich Egusi Soup</h4>
+            <p>Smooth, fluffy pounded yam paired with melon seed soup simmered with pumpkin leaves, stockfish, and assorted meats.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="7500">₦7,500</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="nigerian">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇳🇬 Nigerian</span>
+          <img src="images/abuja spicy.jpg" alt="Abuja Spicy Beef Suya Platter">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Abuja Spicy Beef Suya Platter</h4>
+            <p>Skewered prime beef strips coated in roasted yaji peanut spice, flame-grilled and served with sliced red onions and tomatoes.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="5500">₦5,500</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="nigerian">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇳🇬 Nigerian</span>
+          <img src="images/efo riro.jpg" alt="Efo Riro & Crispy Croaker Fish">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Efo Riro & Crispy Croaker Fish</h4>
+            <p>Savory Yoruba spinach stew cooked in locust beans and palm oil sauce, served with golden-fried whole croaker fish.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="8000">₦8,000</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="american">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇺🇸 American</span>
+          <img src="images/double smoke.jpg" alt="Double Smokehouse Burger">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Double Smokehouse Burger</h4>
+            <p>Two flame-grilled beef patties layered with aged cheddar, crispy onion rings, smoked bacon, and tangy BBQ sauce.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="5500">₦5,500</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="american">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇺🇸 American</span>
+          <img src="images/classic all.jpg" alt="Classic All-American Cheeseburger">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Classic All-American Cheeseburger</h4>
+            <p>Juicy prime beef patty with melted American cheese, crisp iceberg lettuce, vine-ripened tomato, and house burger sauce.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="5000">₦5,000</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="american">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇺🇸 American</span>
+          <img src="images/crispy chicken.jpg" alt="Crispy Chicken & Bacon Brioche">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Crispy Chicken & Bacon Brioche</h4>
+            <p>Crunchy buttermilk fried chicken breast with applewood bacon, melted swiss cheese, and honey-mustard slaw.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="4800">₦4,800</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="american">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇺🇸 American</span>
+          <img src="images/pepperoni.jpg" alt="Pepperoni Feast Wood-Fired Pizza">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Pepperoni Feast Wood-Fired Pizza</h4>
+            <p>Hand-stretched crust loaded with crispy cup-and-char pepperoni, melted provolone, mozzarella, and oregano.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="7000">₦7,000</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="chinese">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇨🇳 Chinese</span>
+          <img src="images/kung pao.jpg" alt="Kung Pao Chicken & Egg Fried Rice">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Kung Pao Chicken & Egg Fried Rice</h4>
+            <p>Wok-tossed chicken cubes with roasted peanuts, bell peppers, and dried chilies in a glossy Sichuan glaze.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="7500">₦7,500</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="chinese">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇨🇳 Chinese</span>
+          <img src="images/sweet sour.jpg" alt="Sweet & Sour Crispy Tiger Prawns">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Sweet & Sour Crispy Tiger Prawns</h4>
+            <p>Tempura-battered king prawns glazed in tangy pineapple-ginger sweet and sour sauce with steamed jasmine rice.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="9000">₦9,000</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="chinese">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇨🇳 Chinese</span>
+          <img src="images/beef.jpg" alt="Beef & Broccoli Lo Mein Noodles">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Beef & Broccoli Lo Mein Noodles</h4>
+            <p>Tender marinated flank steak and crisp broccoli florets tossed with egg noodles in a savory garlic-oyster sauce.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="7200">₦7,200</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="chinese">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇨🇳 Chinese</span>
+          <img src="images/sprin rolls.jpg" alt="Crispy Vegetable Spring Rolls (6 pcs)">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Crispy Vegetable Spring Rolls (6 pcs)</h4>
+            <p>Golden fried pastry rolls stuffed with julienned cabbage, carrots, glass noodles, and shiitake mushrooms with chili dip.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="3800">₦3,800</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="french">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇫🇷 French</span>
+          <img src="images/steak.jpg" alt="Steak Frites with Herb Garlic Butter">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Steak Frites with Herb Garlic Butter</h4>
+            <p>Chargrilled ribeye steak topped with melting parsley-garlic compound butter, served with crispy matchstick fries.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="12500">₦12,500</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="french">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇫🇷 French</span>
+          <img src="images/classic coq.jpg" alt="Classic Coq au Vin">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Classic Coq au Vin</h4>
+            <p>Chicken braised slowly in rich red wine reduction with pearl onions, button mushrooms, smoked lardons, and mashed potatoes.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="9800">₦9,800</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="french">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇫🇷 French</span>
+          <img src="images/f4.png" alt="Truffle Mushroom & Chicken Alfredo">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Truffle Mushroom & Chicken Alfredo</h4>
+            <p>Fettuccine pasta folded into a velvety French cream and parmesan sauce with herb-seared chicken breast.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="8200">₦8,200</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-cuisine="french">
+        <div class="menu-banner">
+          <span class="cuisine-badge">🇫🇷 French</span>
+          <img src="images/croque.jpg" alt="Croque Monsieur & Bistro Salad">
+        </div>
+        <div class="menu-info">
+          <div>
+            <h4>Croque Monsieur & Bistro Salad</h4>
+            <p>Toasted brioche layered with smoked turkey ham, Gruyère cheese, and creamy béchamel sauce, baked golden.</p>
+          </div>
+          <div class="menu-footer">
+            <span class="price" data-ngn="6200">₦6,200</span>
+            <button class="btn add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide-out Cart Drawer -->
+  <div id="cartOverlay" class="cart-overlay"></div>
+  <aside id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Order</h3>
+      <button id="closeCartBtn" class="close-cart" aria-label="Close Cart">&times;</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span id="cartTotal">₦0</span>
+      </div>
+      <button id="checkoutBtn" class="btn" style="width: 100%;">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Contact Us</h4>
+        <p>123 Culinary Avenue, Food District, Abuja</p>
+        <p>Call: +234 904 636 7812</p>
+        <p>Email: hello@firstkitchenrestaurant.com</p>
+      </div>
+      <div>
+        <h4>FIRST KITCHEN RESTAURANT</h4>
+        <p>Four authentic kitchens under one roof—bringing together Nigerian, American, Chinese, and French culinary traditions.</p>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <p>Monday – Sunday</p>
+        <p>10:00 AM – 10:00 PM</p>
+      </div>
+    </div>
+    <div class="copyright">
+      &copy; 2026 FIRST KITCHEN RESTAURANT. All Rights Reserved.
+    </div>
+  </footer>
+<script>
+  const EXCHANGE_RATE = 1550; // 1 USD = 1,550 NGN
+  let currentCurrency = localStorage.getItem('fk_currency') || 'NGN';
+  let cart = JSON.parse(localStorage.getItem('fk_cart')) || [];
+
+  function formatMoney(ngnAmount) {
+    if (currentCurrency === 'USD') {
+      const usd = (ngnAmount / EXCHANGE_RATE).toFixed(2);
+      return '$' + usd;
+    }
+    return '₦' + Number(ngnAmount).toLocaleString();
+  }
+
+  function refreshAllPrices() {
+    document.querySelectorAll('.price[data-ngn]').forEach(el => {
+      const ngn = parseFloat(el.getAttribute('data-ngn'));
+      el.textContent = formatMoney(ngn);
+    });
+    renderCart();
+  }
+
+  const currencySelect = document.getElementById('currencySelect');
+  if (currencySelect) {
+    currencySelect.value = currentCurrency;
+    currencySelect.addEventListener('change', (e) => {
+      currentCurrency = e.target.value;
+      localStorage.setItem('fk_currency', currentCurrency);
+      refreshAllPrices();
+    });
+  }
+
+  const cartDrawer = document.getElementById('cartDrawer');
+  const cartOverlay = document.getElementById('cartOverlay');
+  const openCartBtn = document.getElementById('openCartBtn');
+  const closeCartBtn = document.getElementById('closeCartBtn');
+
+  function toggleCart(show) {
+    if (!cartDrawer || !cartOverlay) return;
+    cartDrawer.classList.toggle('open', show);
+    cartOverlay.classList.toggle('open', show);
+  }
+
+  if (openCartBtn) openCartBtn.addEventListener('click', () => toggleCart(true));
+  if (closeCartBtn) closeCartBtn.addEventListener('click', () => toggleCart(false));
+  if (cartOverlay) cartOverlay.addEventListener('click', () => toggleCart(false));
+
+  function saveCart() {
+    localStorage.setItem('fk_cart', JSON.stringify(cart));
+    renderCart();
+  }
+
+  function addToCart(name, priceNgn) {
+    const existing = cart.find(item => item.name === name);
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      cart.push({ name, priceNgn, qty: 1 });
+    }
+    saveCart();
+  }
+
+  window.updateItemQty = function(index, delta) {
+    cart[index].qty += delta;
+    if (cart[index].qty <= 0) {
+      cart.splice(index, 1);
+    }
+    saveCart();
+  };
+
+  function renderCart() {
+    const badge = document.getElementById('cartBadge');
+    const itemsContainer = document.getElementById('cartItems');
+    const totalEl = document.getElementById('cartTotal');
+
+    const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+    if (badge) badge.textContent = totalCount;
+
+    if (!itemsContainer || !totalEl) return;
+
+    if (cart.length === 0) {
+      itemsContainer.innerHTML = '<p style="color: var(--text-muted); text-align:center; margin-top:40px;">Your cart is currently empty.</p>';
+      totalEl.textContent = formatMoney(0);
+      return;
+    }
+
+    let totalNgn = 0;
+    itemsContainer.innerHTML = cart.map((item, idx) => {
+      totalNgn += item.priceNgn * item.qty;
+      return `
+        <div class="cart-item">
+          <div class="cart-item-info">
+            <h5>${item.name}</h5>
+            <span>${formatMoney(item.priceNgn)} each</span>
+          </div>
+          <div class="qty-controls">
+            <button class="qty-btn" onclick="updateItemQty(${idx}, -1)">−</button>
+            <span>${item.qty}</span>
+            <button class="qty-btn" onclick="updateItemQty(${idx}, 1)">+</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    totalEl.textContent = formatMoney(totalNgn);
+  }
+
+  document.querySelectorAll('.add-to-cart').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      const card = e.target.closest('.menu-card');
+      const name = card.querySelector('h4').textContent.trim();
+      const priceNgn = parseFloat(card.querySelector('.price').getAttribute('data-ngn'));
+      addToCart(name, priceNgn);
+
+      const original = btn.textContent;
+      btn.textContent = 'Added ✓';
+      btn.style.backgroundColor = '#28a745';
+      btn.style.color = '#ffffff';
+      setTimeout(() => {
+        btn.textContent = original;
+        btn.style.backgroundColor = '';
+        btn.style.color = '';
+      }, 1000);
+    });
+  });
+
+  const checkoutBtn = document.getElementById('checkoutBtn');
+  if (checkoutBtn) {
+    checkoutBtn.addEventListener('click', () => {
+      if (cart.length === 0) {
+        alert('Please add items to your cart before checking out.');
+        return;
+      }
+      alert('Thank you for your order at FIRST KITCHEN RESTAURANT! Your order is being prepared.');
+      cart = [];
+      saveCart();
+      toggleCart(false);
+    });
+  }
+
+  // Filter & Search Logic (Menu Page)
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const searchInput = document.getElementById('menuSearch');
+  const menuCards = document.querySelectorAll('.menu-card');
+  let activeCuisine = 'all';
+
+  function filterMenu() {
+    const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
+    menuCards.forEach(card => {
+      const cuisine = card.getAttribute('data-cuisine');
+      const title = card.querySelector('h4').textContent.toLowerCase();
+      const desc = card.querySelector('p').textContent.toLowerCase();
+      const matchesCuisine = activeCuisine === 'all' || cuisine === activeCuisine;
+      const matchesSearch = title.includes(query) || desc.includes(query);
+      card.style.display = (matchesCuisine && matchesSearch) ? 'flex' : 'none';
+    });
+  }
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCuisine = btn.getAttribute('data-filter');
+      filterMenu();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', filterMenu);
+  }
+
+  refreshAllPrices();
+</script>
+</body>
+</html>
